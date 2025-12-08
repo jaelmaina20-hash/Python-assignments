@@ -45,9 +45,7 @@ print("Products found:", len(products))
 with open("jumia_scraped.csv", "w", newline="", encoding="utf-8") as f:
     writer = csv.writer(f)
     writer.writerow([
-        "Name", "Brand", "Price", "Old Price", "Discount",
-        "Reviews", "Rating", "Enhanced Rating",
-        "Image URL", "Product Link"
+        "Name", "Brand", "Price", "Old Price", "Discount", "Reviews", "Rating", "Enhanced Rating", "Image URL", "Product Link"
     ])
 
     for p in products:
